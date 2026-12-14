@@ -1,0 +1,15 @@
+{
+  "packages_urls": [
+    "https://raw.githubusercontent.com/opsinnerclan/ce-cams/updates"
+  ],
+  "releases": [
+    {
+      "version": "6.1.2.60402",
+      "product": "vms",
+      "protocol_version": 6113,
+      "publication_type": "release",
+      "release_date": 1797235774793,
+      "release_delivery_days": 0
+    }
+  ]
+}
