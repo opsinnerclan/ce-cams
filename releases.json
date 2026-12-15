@@ -26,6 +26,14 @@
       "publication_type": "release",
       "release_date": 1797365060905,
       "release_delivery_days": 0
+    },
+    {
+      "version": "6.1.2.60405",
+      "product": "vms",
+      "protocol_version": 6113,
+      "publication_type": "release",
+      "release_date": 1797369797833,
+      "release_delivery_days": 0
     }
   ]
 }

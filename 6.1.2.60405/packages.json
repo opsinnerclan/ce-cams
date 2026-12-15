@@ -1,0 +1,99 @@
+{
+  "version": "6.1.2.60405",
+  "cloudHost": "cloud.opsinnerclan.com",
+  "description": "CE Cams 1.4.5",
+  "eulaVersion": 0,
+  "releaseNotesUrl": "https://github.com/opsinnerclan/ce-cams/releases/tag/v1.4.5",
+  "releaseDate": 1797369797833,
+  "releaseDeliveryDays": 0,
+  "packages": [
+    {
+      "component": "server",
+      "platform": "linux_x64",
+      "variants": [
+        {
+          "name": "ubuntu",
+          "minimumVersion": "24.04"
+        }
+      ],
+      "file": "updates/60405/ce-cams-server_1.4.5_amd64.deb",
+      "size": 26011132,
+      "md5": "3820e33ba03168056dd160d95a500ced",
+      "signature": "d7Z0rLJ0zPMASQsrkXDNTJr1J0MtdSiT8r0MRZecUAcRabRY3BQGbh48IhFFgaUee1XGFwAoM5gnPFvZkodQDg==",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/ce-cams-server_1.4.5_amd64.deb"
+    },
+    {
+      "component": "server",
+      "platform": "linux_arm64",
+      "variants": [
+        {
+          "name": "ubuntu",
+          "minimumVersion": "24.04"
+        }
+      ],
+      "file": "updates/60405/ce-cams-server_1.4.5_arm64.deb",
+      "size": 25136258,
+      "md5": "1d3aa64ea80dec219d1fd6eb408bb08d",
+      "signature": "jQqPv47TZHd9Iv0eb/fBDuLHK00nHz0uqeIaUpLKkz+tngeZPPbKka3A8ZSZ5Lk9PWdTrzG9HaH5n48AoxVtBw==",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/ce-cams-server_1.4.5_arm64.deb"
+    },
+    {
+      "component": "server",
+      "platform": "linux_x64",
+      "variants": [
+        {
+          "name": "docker"
+        }
+      ],
+      "file": "updates/60405/ce-cams-server-docker-1.4.5-amd64.tar.gz",
+      "size": 33956454,
+      "md5": "ca96d9fdcc567a01c688b663ac61caab",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/ce-cams-server-docker-1.4.5-amd64.tar.gz",
+      "signature": "fo/Kib8Dzzh0Rav0lYykw66WofHGAQV9e3nT1vZaicTgTgbt9hECGlg1TNuHmdayz/vtpO4kxrLLMMLIgnriDg=="
+    },
+    {
+      "component": "server",
+      "platform": "linux_arm64",
+      "variants": [
+        {
+          "name": "docker"
+        }
+      ],
+      "file": "updates/60405/ce-cams-server-docker-1.4.5-arm64.tar.gz",
+      "size": 31632301,
+      "md5": "8e349926dd20b655fa0fa12568753554",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/ce-cams-server-docker-1.4.5-arm64.tar.gz",
+      "signature": "rYgyo+Pn0AuOQkriMS2e+XG/R96BORiZrsf42ls9YY1DdGdgKUVZFwbFjcwAmJorymZl+3oYCSakC393f7XfAA=="
+    },
+    {
+      "component": "server",
+      "platform": "windows_x64",
+      "variants": [],
+      "file": "updates/60405/CECamsServerSetup-1.4.5.exe",
+      "size": 90637406,
+      "md5": "08384e6f56f45699ad9fab9a6bc29907",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/CECamsServerSetup-1.4.5.exe",
+      "signature": "96a6MGnF1+GYcP41ZPw4N2mPF+iVfoZXCxKH3w3pbxqwx/7cuuNa816yozizHu+runfD8xDJvoWKR+QmZmCfCw=="
+    },
+    {
+      "component": "client",
+      "platform": "linux_x64",
+      "variants": [],
+      "file": "ce-cams-client-update-1.4.5-linux_x64.zip",
+      "size": 384751679,
+      "md5": "9a30811c2bfed6d8317866602f285356",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/ce-cams-client-update-1.4.5-linux_x64.zip",
+      "signature": ""
+    },
+    {
+      "component": "client",
+      "platform": "windows_x64",
+      "variants": [],
+      "file": "ce-cams-client-update-1.4.5-windows_x64.zip",
+      "size": 234657291,
+      "md5": "b214ef19493be9ae7b8395c46522e445",
+      "url": "https://github.com/opsinnerclan/ce-cams/releases/download/v1.4.5/ce-cams-client-update-1.4.5-windows_x64.zip",
+      "signature": ""
+    }
+  ]
+}
